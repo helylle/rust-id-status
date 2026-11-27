@@ -1,0 +1,16 @@
+---
+---
+@import "{{ site.theme }}";
+
+@media (prefers-color-scheme: dark) {
+  body { background-color: #0d1117; color: #e6edf3; }
+  a { color: #58a6ff; }
+  .markdown-body { color: #e6edf3; }
+  .markdown-body h1, .markdown-body h2 { border-bottom-color: #30363d; }
+  .markdown-body h1 a { color: #e6edf3; }
+  .markdown-body table th, .markdown-body table td { border-color: #30363d; }
+  .markdown-body table tr { background-color: #0d1117; border-top-color: #30363d; }
+  .markdown-body table tr:nth-child(2n) { background-color: #161b22; }
+  .markdown-body code, .markdown-body tt { background-color: rgba(110, 118, 129, 0.4); }
+  .markdown-body hr { background-color: #30363d; border-bottom-color: #30363d; }
+}
